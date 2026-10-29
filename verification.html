@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital PC Permit Verification</title>
+    <link rel="stylesheet" href="verification.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Digital PC Permit Verification</h1>
+      <p>Security officer check for a registered student PC</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <label for="studentId">Student ID</label>
+        <input
+          type="text"
+          id="studentId"
+          name="studentId"
+          placeholder="Example: JU/1234/15"
+          autocomplete="off"
+        />
+        <button type="button" id="findStudentBtn">Find Student</button>
+
+        <section id="studentSection" aria-live="polite">
+          <h2>Student</h2>
+          <p><strong>Name:</strong> <span id="studentName">—</span></p>
+          <p><strong>Department:</strong> <span id="studentDepartment">—</span></p>
+        </section>
+
+        <section id="pcSection" aria-live="polite">
+          <h2>Registered PC</h2>
+          <p><strong>Brand:</strong> <span id="pcBrand">—</span></p>
+          <p><strong>Model:</strong> <span id="pcModel">—</span></p>
+          <p><strong>Serial Number:</strong> <span id="pcSerial">—</span></p>
+        </section>
+
+        <label for="physicalSerial">Physical PC serial number</label>
+        <input
+          type="text"
+          id="physicalSerial"
+          name="physicalSerial"
+          placeholder="Type the serial number printed on the computer"
+          autocomplete="off"
+        />
+        <button type="button" id="verifyBtn">Verify PC</button>
+
+        <div id="result" role="status" aria-live="polite">
+          Verification result will appear here.
+        </div>
+      </section>
+    </main>
+
+    <script src="verification.js"></script>
+  </body>
+</html>

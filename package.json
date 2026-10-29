@@ -1,0 +1,19 @@
+{
+  "name": "pc-v1",
+  "version": "1.0.0",
+  "description": "Digital PC Permit Verification System prototype",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.0"
+  }
+}
